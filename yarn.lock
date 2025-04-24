@@ -5248,7 +5248,7 @@ __metadata:
     "@types/uuid": ^9.0.2
     axios: ^1.6.2
     babel-jest: ^29.7.0
-    better-sse: ^0.10.0
+    better-sse: ^0.14.1
     concurrently: ^8.2.1
     cors: ^2.8.5
     dayjs: ^1.11.10
@@ -11804,10 +11804,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"better-sse@npm:^0.10.0":
-  version: 0.10.0
-  resolution: "better-sse@npm:0.10.0"
-  checksum: 92ae12524e198c93443ca7fcaa4badb945f931496c0bc0adc0a726e28cf35221c47ea8333e0b86fb6e7fc4ebf511db6b3a037970a3a9523acd6689dbc298fc59
+"better-sse@npm:^0.14.1":
+  version: 0.14.1
+  resolution: "better-sse@npm:0.14.1"
+  checksum: fddb766b820cc212b2f738a77d3d430bff453b9ff4bdfecf58a870dd871f27afb04927803e6d72710834200ad348eb4ecd5134d610c3c1325e52b5c4f60829f1
   languageName: node
   linkType: hard
 
